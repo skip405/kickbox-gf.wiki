@@ -31,3 +31,14 @@ Filter `kickbox_gf_field_name_before_verification` allows to change the field na
 ## kickbox_gf_field_value_before_verification
 
 Filter `kickbox_gf_field_value_before_verification` allows to change the passed field value before verification.
+
+## kickbox_gf_verification
+
+Filter `kickbox_gf_verification` allows to change the verification. This filter fires for cached verifications too.
+
+```
+add_filter( 'kickbox_gf_verification', function ( $verification ) {
+    return $verification;
+} );
+
+```
