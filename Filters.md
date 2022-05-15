@@ -36,6 +36,8 @@ Filter `kickbox_gf_field_value_before_verification` allows to change the passed 
 
 Filter `kickbox_gf_verification` allows to change the verification. **NB**: This filter fires for cached verifications too.
 
+Example:
+
 ```
 add_filter( 'kickbox_gf_verification', function ( $verification ) {
     return $verification;
@@ -47,9 +49,24 @@ add_filter( 'kickbox_gf_verification', function ( $verification ) {
 
 Filter `kickbox_gf_interpretation` allows to change the interpretation. **NB**: This filter fires for failed verifications too.
 
+Example:
+
 ```
 add_filter( 'kickbox_gf_interpretation', function ( $interpretation ) {
     return $interpretation;
+} );
+
+```
+
+## kickbox_gf_ignored_reasons
+
+Filter `kickbox_gf_ignored_reasons` allows to modify the list of Kickbox reasons that should be ignored and passed as `valid`. Defaults to `array( "timeout", "unexpected_error" )`.
+
+Example:
+
+```
+add_filter( 'kickbox_gf_ignored_reasons', function ( $reasons ) {
+    return array();
 } );
 
 ```
