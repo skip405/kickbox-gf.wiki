@@ -121,7 +121,7 @@ Filter `kickbox_gf_configuration` allows to modify the Kickbox settings to check
 
 | Name | Type | Description | Default |
 | --- | --- | --- | --- |
-| `$config` | `array` | Kickbox validation configuration | `array( 'valid-types' => array( 'deliverable' ), 'sendex' => 0.4 )` |
+| `$config` | `array` | Kickbox validation configuration | ```array( 'valid-types' => array( 'deliverable' ), 'sendex' => 0.4 )``` |
 
 **Example**:
 
