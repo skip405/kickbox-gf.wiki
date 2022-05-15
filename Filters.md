@@ -2,7 +2,13 @@
 
 Filter `kickbox_gf_verification_priority` allows to change the default verification priority. Defaults to `11`.
 
-Example:
+**Params**:
+
+| Name | Type | Description |
+| --- | --- | --- |
+| `$priority` | `int`| WordPress priority for `apply_filters()` |
+
+**Example**:
 
 ```
 add_filter( 'kickbox_gf_verification_priority', function () {
@@ -15,7 +21,13 @@ add_filter( 'kickbox_gf_verification_priority', function () {
 
 Filter `kickbox_gf_api_key` allows to specify a Kickbox API key. Defaults to the value set on the plugin settings page.
 
-Example:
+**Params**:
+
+| Name | Type | Description |
+| --- | --- | --- |
+| `$api_key` | `string`| Kickbox API key |
+
+**Example**:
 
 ```
 add_filter( 'kickbox_gf_api_key', function () {
