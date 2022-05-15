@@ -1,12 +1,25 @@
 ## kickbox_gf_verification_priority
 
-Filter `kickbox_gf_verification_priority` can be used to change the default verification priority. Defaults to `11`.
+Filter `kickbox_gf_verification_priority` allows to change the default verification priority. Defaults to `11`.
 
 Example:
 
 ```
 add_filter( 'kickbox_gf_verification_priority', function () {
     return 10;
+} );
+
+```
+
+## kickbox_gf_api_key
+
+Filter `kickbox_gf_api_key` allows to specify a Kickbox API key. Defaults to the value set on the plugin settings page.
+
+Example:
+
+```
+add_filter( 'kickbox_gf_api_key', function () {
+    return 'KICKBOX_API_KEY'; // use a valid Kickbox API key
 } );
 
 ```
