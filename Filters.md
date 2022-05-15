@@ -14,7 +14,6 @@ Filter `kickbox_gf_verification_priority` allows to change the default verificat
 add_filter( 'kickbox_gf_verification_priority', function () {
     return 10;
 } );
-
 ```
 
 ## kickbox_gf_api_key
@@ -33,7 +32,6 @@ Filter `kickbox_gf_api_key` allows to specify a Kickbox API key. Defaults to the
 add_filter( 'kickbox_gf_api_key', function () {
     return 'KICKBOX_API_KEY'; // use a valid Kickbox API key
 } );
-
 ```
 
 ## kickbox_gf_field_name_before_verification
@@ -72,7 +70,6 @@ Filter `kickbox_gf_verification` allows to change the verification. **NB**: This
 add_filter( 'kickbox_gf_verification', function ( $verification ) {
     return $verification;
 } );
-
 ```
 
 ## kickbox_gf_interpretation
@@ -91,7 +88,6 @@ Filter `kickbox_gf_interpretation` allows to change the interpretation. **NB**: 
 add_filter( 'kickbox_gf_interpretation', function ( $interpretation ) {
     return $interpretation;
 } );
-
 ```
 
 ## kickbox_gf_ignored_reasons
@@ -110,7 +106,6 @@ Filter `kickbox_gf_ignored_reasons` allows to modify the list of Kickbox reasons
 add_filter( 'kickbox_gf_ignored_reasons', function ( $reasons ) {
     return array();
 } );
-
 ```
 
 ## kickbox_gf_configuration
@@ -132,5 +127,4 @@ add_filter( 'kickbox_gf_configuration', function ( $config ) {
 
     return $config;
 } );
-
 ```
