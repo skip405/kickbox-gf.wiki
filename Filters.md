@@ -62,7 +62,7 @@ add_filter( 'kickbox_gf_interpretation', function ( $interpretation ) {
 
 Filter `kickbox_gf_ignored_reasons` allows to modify the list of Kickbox reasons that should be ignored and interpreted as `valid`. Defaults to `array( "timeout", "unexpected_error" )`.
 
-### Example:
+**Example**:
 
 ```
 add_filter( 'kickbox_gf_ignored_reasons', function ( $reasons ) {
