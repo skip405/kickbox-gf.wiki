@@ -128,3 +128,5 @@ add_filter( 'kickbox_gf_configuration', function ( $config ) {
     return $config;
 } );
 ```
+
+## kickbox_gf_cache_item
