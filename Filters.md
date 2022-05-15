@@ -127,7 +127,7 @@ Filter `kickbox_gf_configuration` allows to modify the Kickbox settings to check
 
 ```
 add_filter( 'kickbox_gf_configuration', function ( $config ) {
-    $config['sendex'] = 0.7;
+    $config['sendex']      = 0.7;
     $config['valid-types'] = array( 'deliverable', 'risky', 'unknown' );
 
     return $config;
