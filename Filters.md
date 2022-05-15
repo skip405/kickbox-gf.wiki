@@ -34,11 +34,22 @@ Filter `kickbox_gf_field_value_before_verification` allows to change the passed 
 
 ## kickbox_gf_verification
 
-Filter `kickbox_gf_verification` allows to change the verification. This filter fires for cached verifications too.
+Filter `kickbox_gf_verification` allows to change the verification. **NB**: This filter fires for cached verifications too.
 
 ```
 add_filter( 'kickbox_gf_verification', function ( $verification ) {
     return $verification;
+} );
+
+```
+
+## kickbox_gf_interpretation
+
+Filter `kickbox_gf_interpretation` allows to change the interpretation. **NB**: This filter fires for failed verifications too.
+
+```
+add_filter( 'kickbox_gf_interpretation', function ( $interpretation ) {
+    return $interpretation;
 } );
 
 ```
