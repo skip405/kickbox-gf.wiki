@@ -23,3 +23,11 @@ add_filter( 'kickbox_gf_api_key', function () {
 } );
 
 ```
+
+## kickbox_gf_field_name_before_verification
+
+Filter `kickbox_gf_field_name_before_verification` allows to change the field name before getting its value from `$_POST`. Defaults to `"input_{$field['id']}"`.
+
+## kickbox_gf_field_value_before_verification
+
+Filter `kickbox_gf_field_value_before_verification` allows to change the passed field value before verification.
