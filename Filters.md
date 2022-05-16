@@ -1,17 +1,17 @@
-## kickbox_gf_verification_priority
+## kickbox_gf_validation_priority
 
-Filter `kickbox_gf_verification_priority` allows to change the default verification priority. Defaults to `11`.
+Filter `kickbox_gf_validation_priority` allows to change the default validation priority.
 
 **Params**:
 
-| Name | Type | Description |
-| --- | --- | --- |
-| `$priority` | `int` | WordPress priority for `apply_filters()` |
+| Name | Type | Description | Default |
+| --- | --- | --- | --- |
+| `$priority` | `int` | WordPress priority for `apply_filters()` | `11` |
 
 **Example**:
 
 ```
-add_filter( 'kickbox_gf_verification_priority', function () {
+add_filter( 'kickbox_gf_validation_priority', function () {
     return 10;
 } );
 ```
