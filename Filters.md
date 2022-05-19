@@ -103,11 +103,11 @@ Filter `kickbox_gf_ignored_reasons` allows to modify the list of Kickbox reasons
 <tbody>
 <tr>
 <td>
-```
+<pre><code>
     array(
         "foo" => "bar"
     );
-```
+</code></pre>
 </td>
 </tr>
 </tbody>
