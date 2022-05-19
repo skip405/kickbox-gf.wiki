@@ -107,19 +107,13 @@ Filter `kickbox_gf_ignored_reasons` allows to modify the list of Kickbox reasons
 </thead>
 <tbody>
 <tr>
-<td>
-<pre><code>$reasons</code></pre>
-</td>
-<td>
-<pre><code>array</code></pre>
-</td>
+<td><code>$reasons</code></td>
+<td><code>array</code></td>
 <td>Kickbox reasons to be interpreted as valid</td>
-<td>
-<pre><code>array(
+<td><code>array(
     "timeout",
     "unexpected_error",
-);</code></pre>
-</td>
+);</code></td>
 </tr>
 </tbody>
 </table>
