@@ -110,10 +110,10 @@ Filter `kickbox_gf_ignored_reasons` allows to modify the list of Kickbox reasons
 <td><code>$reasons</code></td>
 <td><code>array</code></td>
 <td>Kickbox reasons to be interpreted as valid</td>
-<td><code>array(
+<td><pre><code>array(
     "timeout",
     "unexpected_error",
-);</code></td>
+);</code></pre></td>
 </tr>
 </tbody>
 </table>
