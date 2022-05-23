@@ -1,4 +1,4 @@
-### `kickbox_gf_validation_priority`
+## `kickbox_gf_validation_priority`
 
 Filter `kickbox_gf_validation_priority` allows to change the default validation priority.
 
@@ -177,3 +177,27 @@ Filter `kickbox_gf_generic_error_message` allows to modify the generic error mes
 ### `kickbox_gf_{$reason}_error_message`
 
 Dynamic filter `kickbox_gf_{$reason}_error_message` allows to modify the error messages that will be shown for various [Kickbox reasons](https://docs.kickbox.com/docs/terminology#result-reason).
+
+**Params**:
+
+| Name | Type | Description |
+| --- | --- | --- |
+| `$message` | `string` | Message to show for a specific `$reason`. |
+
+**Example**:
+
+```
+add_filter( 'kickbox_gf_invalid_smtp_error_message', function ( $message ) {
+    return esc_html__( "There seems to be an issue with your email provider's SMTP server.", "your-text-domain" );
+} );
+```
+
+### `kickbox_gf_form_{$form['id']}_{$reason}_error_message`
+
+Dynamic filter `kickbox_gf_form_{$form['id']}_{$reason}_error_message` allows to modify the error messages that will be shown for various [Kickbox reasons](https://docs.kickbox.com/docs/terminology#result-reason) for a specific form.
+
+**Params**:
+
+| Name | Type | Description |
+| --- | --- | --- |
+| `$message` | `string` | Message to show for a specific `$reason` for a specific `$form['id']`. |
