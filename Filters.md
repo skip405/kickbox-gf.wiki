@@ -1,4 +1,4 @@
-## kickbox_gf_validation_priority
+## `kickbox_gf_validation_priority`
 
 Filter `kickbox_gf_validation_priority` allows to change the default validation priority.
 
@@ -16,7 +16,7 @@ add_filter( 'kickbox_gf_validation_priority', function () {
 } );
 ```
 
-## kickbox_gf_api_key
+## `kickbox_gf_api_key`
 
 Filter `kickbox_gf_api_key` allows to specify a Kickbox API key. Defaults to the value set on the plugin settings page.
 
@@ -34,7 +34,7 @@ add_filter( 'kickbox_gf_api_key', function () {
 } );
 ```
 
-## kickbox_gf_field_name_before_verification
+## `kickbox_gf_field_name_before_verification`
 
 Filter `kickbox_gf_field_name_before_verification` allows to change the field `name` before getting its value from `$_POST`. Defaults to `"input_{$field['id']}"`.
 
@@ -44,7 +44,7 @@ Filter `kickbox_gf_field_name_before_verification` allows to change the field `n
 | --- | --- | --- |
 | `$field_name` | `string` | Field `name` attribute |
 
-## kickbox_gf_field_value_before_verification
+## `kickbox_gf_field_value_before_verification`
 
 Filter `kickbox_gf_field_value_before_verification` allows to change the passed field value before verification.
 
@@ -54,7 +54,7 @@ Filter `kickbox_gf_field_value_before_verification` allows to change the passed 
 | --- | --- | --- |
 | `$field_value` | `string` | Submitted value |
 
-## kickbox_gf_verification
+## `kickbox_gf_verification`
 
 Filter `kickbox_gf_verification` allows to change the verification. **NB**: This filter fires for cached verifications too.
 
@@ -72,7 +72,7 @@ add_filter( 'kickbox_gf_verification', function ( $verification ) {
 } );
 ```
 
-## kickbox_gf_interpretation
+## `kickbox_gf_interpretation`
 
 Filter `kickbox_gf_interpretation` allows to change the interpretation. **NB**: This filter fires for failed verifications too.
 
@@ -90,7 +90,7 @@ add_filter( 'kickbox_gf_interpretation', function ( $interpretation ) {
 } );
 ```
 
-## kickbox_gf_ignored_reasons
+## `kickbox_gf_ignored_reasons`
 
 Filter `kickbox_gf_ignored_reasons` allows to modify the list of Kickbox reasons that should be ignored and interpreted as `valid`.
 
@@ -108,7 +108,7 @@ add_filter( 'kickbox_gf_ignored_reasons', function ( $reasons ) {
 } );
 ```
 
-## kickbox_gf_configuration
+## `kickbox_gf_configuration`
 
 Filter `kickbox_gf_configuration` allows to modify the Kickbox settings to check values against.
 
@@ -129,7 +129,9 @@ add_filter( 'kickbox_gf_configuration', function ( $config ) {
 } );
 ```
 
-## kickbox_gf_cache_item
+## Caching
+
+### `kickbox_gf_cache_item`
 
 Filter `kickbox_gf_cache_item` allows to modify the item that is going to be cached.
 
@@ -139,7 +141,7 @@ Filter `kickbox_gf_cache_item` allows to modify the item that is going to be cac
 | --- | --- | --- | --- |
 | `$item` | `array` | Item to store in the DB. **NB**: Do not modify existing key names. | ```array( 'kickbox' => $verification, 'verification-timestamp' => time() )``` |
 
-## kickbox_gf_verification_cache_key
+### `kickbox_gf_verification_cache_key`
 
 Filter `kickbox_gf_verification_cache_key` allows to modify the item that is going to be cached.
 
@@ -150,7 +152,7 @@ Filter `kickbox_gf_verification_cache_key` allows to modify the item that is goi
 | `$cache_key` | `string` | Cache key name for `$email`. |
 | `$email` | `string` | Verified email to cache. |
 
-## `kickbox_gf_results_caching_duration`
+### `kickbox_gf_results_caching_duration`
 
 Filter `kickbox_gf_results_caching_duration` allows to modify the caching duration. A daily cron-job would be added to prune old caches.
 
@@ -162,4 +164,16 @@ Filter `kickbox_gf_results_caching_duration` allows to modify the caching durati
 
 ## Error messages
 
-### kickbox_gf_generic_error_message
+### `kickbox_gf_generic_error_message`
+
+Filter `kickbox_gf_generic_error_message` allows to modify the generic error message that will be shown for invalid email verifications.
+
+**Params**:
+
+| Name | Type | Description | Default |
+| --- | --- | --- | --- |
+| `$error_message` | `string` | Error message. | An i18n'ed `There seems to be an issue with your email address.`.
+
+### `kickbox_gf_{$reason}_error_message`
+
+Dynamic filter `kickbox_gf_{$reason}_error_message` allows to modify the error messages that will be shown for various [Kickbox reasons](https://docs.kickbox.com/docs/terminology#result-reason).
