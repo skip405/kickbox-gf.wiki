@@ -138,3 +138,24 @@ Filter `kickbox_gf_cache_item` allows to modify the item that is going to be cac
 | Name | Type | Description | Default |
 | --- | --- | --- | --- |
 | `$item` | `array` | Item to store in the DB. **NB**: Do not modify existing key names. | ```array( 'kickbox' => $verification, 'verification-timestamp' => time() )``` |
+
+## kickbox_gf_verification_cache_key
+
+Filter `kickbox_gf_verification_cache_key` allows to modify the item that is going to be cached.
+
+**Params**:
+
+| Name | Type | Description |
+| --- | --- | --- |
+| `$cache_key` | `string` | Cache key name for `$email`. |
+| `$email` | `string` | Verified email to cache. |
+
+## kickbox_gf_results_caching_duration
+
+Filter `kickbox_gf_results_caching_duration` allows to modify the caching duration. A daily cron-job would be added to prune old caches.
+
+**Params**:
+
+| Name | Type | Description |
+| --- | --- | --- |
+| `$duration` | `int` | Cache duration (in days). |
