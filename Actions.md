@@ -63,3 +63,13 @@ Action `kickbox_gf_verifications_pruned` fires when the CRON-job responsible for
 | Name | Type | Description |
 | --- | --- | --- |
 | `$stored_verifications` | `array` | Cached email verifications |
+
+## kickbox_gf_verification_cached
+
+Action `kickbox_gf_verification_cached` fires when a verification has been saved in the database.
+
+**Params**:
+
+| Name | Type | Description |
+| --- | --- | --- |
+| `$verification_to_store` | `array` | [Filtered](https://github.com/skip405/kickbox-gf/wiki/Filters#kickbox_gf_cache_item) item that was saved |
