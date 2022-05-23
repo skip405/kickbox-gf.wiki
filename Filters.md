@@ -150,7 +150,7 @@ Filter `kickbox_gf_verification_cache_key` allows to modify the item that is goi
 | `$cache_key` | `string` | Cache key name for `$email`. |
 | `$email` | `string` | Verified email to cache. |
 
-## kickbox_gf_results_caching_duration
+## `kickbox_gf_results_caching_duration`
 
 Filter `kickbox_gf_results_caching_duration` allows to modify the caching duration. A daily cron-job would be added to prune old caches.
 
@@ -159,3 +159,7 @@ Filter `kickbox_gf_results_caching_duration` allows to modify the caching durati
 | Name | Type | Description |
 | --- | --- | --- |
 | `$duration` | `int` | Cache duration (in days). |
+
+## Error messages
+
+### kickbox_gf_generic_error_message
