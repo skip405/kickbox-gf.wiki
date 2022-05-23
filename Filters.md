@@ -130,3 +130,11 @@ add_filter( 'kickbox_gf_configuration', function ( $config ) {
 ```
 
 ## kickbox_gf_cache_item
+
+Filter `kickbox_gf_cache_item` allows to modify the item that is going to be cached.
+
+**Params**:
+
+| Name | Type | Description | Default |
+| --- | --- | --- | --- |
+| `$item` | `array` | Item to store in the DB. **NB**: Do not modify existing key names. | ```array( 'kickbox' => $verification, 'verification-timestamp' => time() )``` |
