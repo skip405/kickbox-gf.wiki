@@ -96,28 +96,6 @@ Filter `kickbox_gf_ignored_reasons` allows to modify the list of Kickbox reasons
 
 **Params**:
 
-<table>
-<thead>
-<tr>
-<th>Name</th>
-<th>Type</th>
-<th>Description</th>
-<th>Default</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><code>$reasons</code></td>
-<td><code>array</code></td>
-<td>Kickbox reasons to be interpreted as valid</td>
-<td><pre><code>array(
-    "timeout",
-    "unexpected_error",
-);</code></pre></td>
-</tr>
-</tbody>
-</table>
-
 | Name | Type | Description | Default |
 | --- | --- | --- | --- |
 | `$reasons` | `array` | Kickbox reasons to be interpreted as valid | `array( "timeout", "unexpected_error" )` |
