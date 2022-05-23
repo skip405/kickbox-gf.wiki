@@ -1,4 +1,4 @@
-## `kickbox_gf_validation_priority`
+### `kickbox_gf_validation_priority`
 
 Filter `kickbox_gf_validation_priority` allows to change the default validation priority.
 
