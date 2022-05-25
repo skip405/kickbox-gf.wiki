@@ -56,7 +56,7 @@ Action `kickbox_gf_verifications_before_pruning` fires when the CRON-job respons
 
 ## kickbox_gf_verifications_pruned
 
-Action `kickbox_gf_verifications_pruned` fires when the CRON-job responsible for pruning cached verifications has put the pruned ones to the database.
+Action `kickbox_gf_verifications_pruned` fires when the CRON-job responsible for pruning cached verifications pruned old verifications and put fresh ones to the database.
 
 **Params**:
 
